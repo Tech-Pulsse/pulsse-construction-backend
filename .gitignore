@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+ENV/
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+CREDENTIALS*
+create_local_db.sql
+*.pem
+*.key
+
+# Private notes and daily work logs
+private.docs/
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+daily-work*.md
+daily_work*.md
+
+# Databases
+*.sqlite3
+*.sqlite3-journal
+*.db
+*.dump
+*.backup
+
+# Generated
+*.log
+*.log.*
+logs/*
+!logs/.gitkeep
+staticfiles/
+media/
+.coverage
+htmlcov/
